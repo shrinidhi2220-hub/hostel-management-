@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hostel Management System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <h1>🏨 Hostel Management System</h1>
+        <p>Smart System for Student Hostel Management</p>
+    </header>
+
+    <nav>
+        <a href="#students">Students</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#complaints">Complaints</a>
+        <a href="#fees">Fees</a>
+    </nav>
+
+    <section id="students">
+        <h2>Student Register</h2>
+        <form id="studentForm">
+            <input type="text" placeholder="Student Name" required />
+            <input type="text" placeholder="Student ID" required />
+            <input type="text" placeholder="Department" required />
+            <button type="submit">Add Student</button>
+        </form>
+        <ul id="studentList"></ul>
+    </section>
+
+    <section id="rooms">
+        <h2>Room Allocation</h2>
+        <button onclick="allocateRoom()">Allocate Room</button>
+        <p id="roomResult"></p>
+    </section>
+
+    <section id="complaints">
+        <h2>Complaints</h2>
+        <input type="text" id="complaintInput" placeholder="Write complaint...">
+        <button onclick="addComplaint()">Submit</button>
+        <ul id="complaintList"></ul>
+    </section>
+
+    <section id="fees">
+        <h2>Fees Status</h2>
+        <button onclick="chec
